@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #010a05;
+    color: #f3f7f5;
+  }
+
+  h1, h2, h3, .font-syne {
+    font-family: 'Syne', sans-serif;
+  }
+
+  .font-mono-tech {
+    font-family: 'Space Grotesk', monospace;
+  }
+}
+
+/* Luxury Darkest Forest Green & Warm Amber-Orange Theme */
+.bg-radial-darkest-green {
+  background: radial-gradient(circle at 50% 50%, #031c10 0%, #02120a 50%, #010804 100%);
+}
+
+.bg-radial-orange-glow {
+  background: radial-gradient(circle at center, rgba(255, 122, 26, 0.18) 0%, rgba(249, 115, 22, 0.06) 45%, transparent 75%);
+}
+
+.bg-radial-green-depth {
+  background: radial-gradient(circle at center, rgba(16, 185, 129, 0.08) 0%, rgba(2, 20, 11, 0.4) 60%, transparent 90%);
+}
+
+/* Custom smooth scrollbar in Darkest Green & Orange */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #010804;
+}
+::-webkit-scrollbar-thumb {
+  background: #143825;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff7a1a;
+}
+
+/* Hardware accelerated transform utility */
+.gpu-layer {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "IdeaJam",
+  "description": "An immersive scroll-driven intro where floating glimpses zoom out into a grand mosaic and converge into the ideajam logo, leading into the interactive creative platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
